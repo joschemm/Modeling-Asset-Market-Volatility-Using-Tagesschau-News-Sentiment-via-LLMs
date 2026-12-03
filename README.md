@@ -27,11 +27,9 @@ The article archive initially contained around 42,000 records. The analysis excl
 
 The main part of this project was made with python, but the GARCH-X model was carried out in R, as python had no package that could do this test. 
 
-Project files and reproducibility
-
 ## The project currently contains:
 
-- `Data` —  a folder containing the raw and processed data
+- `Data` —  a folder containing the raw and processed data. Does **NOT** contain the scraped articles, as I do no want to violate any guidelines.
 - `Figures and Tables` — the most important figures and tables from the results
 - `scripts` — the actual code. Contains the following documents:
   - `01_The_webscraper.py` — collects article data from the Tagesschau archive.
@@ -43,7 +41,7 @@ Project files and reproducibility
 
 ## Reproducability
 
-To reproduce the project, the reader needs to include its own API-key, to update the file paths and to extend the end time of the webscraper, which is currently only scraping 2020. 
+To reproduce the project, the reader needs to include its own API-key, to update the file paths and to extend the end time of the webscraper, which is currently only scraping 2020. The article dataset is due to policy reasons not included. So the reproducibility of this project is to some degree restricted. I am sorry. 
 
 The analysis uses Python packages including pandas, NumPy, matplotlib, seaborn, yfinance, openpyxl, BeautifulSoup, requests, `arch`, statsmodels, SciPy, and Stargazer. The sentiment-scoring notebook additionally uses the OpenAI Python client. 
 
