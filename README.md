@@ -32,7 +32,7 @@ The main part of this project was made with python, but the GARCH-X model was ca
 
 ## The project currently contains:
 
-- **There is no data folder** —  I regret to inform you that I cannot publish my data. I have omitted the underlying datasets because Yahoo Finance prohibits redistribution of its market data, and I do not have confirmed permission to republish the Tagesschau article text. To protect myself this github project is somehwat incomplete.
+- **No data folder** —  I regret to inform you that I cannot publish my data. I have omitted the underlying datasets because Yahoo Finance prohibits redistribution of its market data, and I do not have confirmed permission to republish the Tagesschau article text. To protect myself this github project is somehwat incomplete.
 - `Figures and Tables` — the most important figures and tables from the results:
   - `fig_01_avg_sentiment_score_per_month_with_negative_values.png` — monthly average signed sentiment score over time.
   - `fig_02__article_topic_distribution.png` — distribution of articles across topics.
