@@ -53,6 +53,6 @@ The main part of this project was made with python, but the GARCH-X model was ca
 
 To reproduce the project, the reader needs to include its own API-key, to update the file paths and to extend the end time of the webscraper, which is currently only scraping 2020. This project does not publish any data, because of potential legal issues. So the reproducibility of this project is to some degree restricted.
 
-The analysis uses Python packages including pandas, NumPy, matplotlib, seaborn, yfinance, openpyxl, BeautifulSoup, requests, `arch`, statsmodels, SciPy, and Stargazer. The sentiment-scoring notebook additionally uses the OpenAI Python client. 
+The analysis uses Python packages including pandas, NumPy, matplotlib, seaborn, yfinance, openpyxl, BeautifulSoup, requests, arch, statsmodels, SciPy, and Stargazer. The sentiment-scoring notebook additionally uses the OpenAI Python client. 
 
 See `Paper.pdf` for the detailed methodology, results, discussion, and references. Note, that I modified pages to cover private information. 
