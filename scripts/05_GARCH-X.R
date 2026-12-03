@@ -4,7 +4,7 @@
 library(rugarch)
 library(zoo)
 
-dax <- read.csv("/Users/johannes/Documents/Master Economics /2. Semester/Applied Econometrics/Coding for Econometrics/dax_with_sentiment.csv", stringsAsFactors = FALSE)
+dax <- read.csv("YOUR PATH", stringsAsFactors = FALSE)
 
 # check it loaded correctly
 head(dax)
