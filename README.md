@@ -1,0 +1,1 @@
+# Modeling-Asset-Market-Volatility-Using-Tagesschau-News-Sentiment-via-LLMs
