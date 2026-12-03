@@ -24,7 +24,6 @@ The article archive initially contained around 42,000 records. The analysis excl
 | Analysis | Result | Interpretation |
 | --- | --- | --- |
 | LLM sentiment validation | 81.3% accuracy; Macro F1 = 0.78 | Useful, but imperfect classification. Machine Learning models like FinBERT scored higher reported scores. |
-| Baseline GARCH(1,1) | \(\alpha_1 = 0.1657\), \(\beta_1 = 0.7697\); sum = 0.955 | Volatility is persistent. Residual diagnostics reported no remaining autocorrelation or ARCH effects. |
 | GARCH(1,1)-X | Sentiment intensity coefficient = 0.241 (standard error 0.143; p = 0.0926). Article count is not significant. | The sentiment estimate is positive and significant only at the 10% level, not at the conventional 5% level. This is not enough to determine the sentiment score as a good predictor. |
 | ARDL / OLS checks | The contemporaneous sentiment coefficient is small, negative, and not statistically significant. AIC selects an ARDL(4,2,0), where the second sentiment lag is positive and significant; BIC selects ARDL(4,0,0), which excludes sentiment. | The evidence changes with lag selection and does not provide a stable sentiment result. Article count is not significant. |
 
