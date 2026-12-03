@@ -31,14 +31,15 @@ Project files and reproducibility
 
 ## The project currently contains:
 
-- A data Folder containing the raw and processed data
-- The most important figures and tables from the results 
-- `01_The_webscraper.py` — collects article data from the Tagesschau archive.
-- `02_data_processing.py` — combines and filters article data and downloads DAX prices.
-- `03_sentiment_score_evaluation.ipynb` — evaluates sentiment classification against Financial PhraseBank labels.
-- `04_GARCH_ARDL.ipynb` — estimates GARCH and ARDL models and prepares the data used for the GARCH-X analysis.
-- `05_GARCH_X.r` — the GARCH-X analysis.
-- `Paper.pdf` — the term paper describing the full method and results.
+- `Data` —  a folder containing the raw and processed data
+- `Figures and Tables` — the most important figures and tables from the results
+- `scripts` — the actual code. Contains the following documents:
+  - `01_The_webscraper.py` — collects article data from the Tagesschau archive.
+  - `02_data_processing.py` — combines and filters article data and downloads DAX prices.
+  - `03_sentiment_score_evaluation.ipynb` — evaluates sentiment classification against Financial PhraseBank labels.
+  - `04_GARCH_ARDL.ipynb` — estimates GARCH and ARDL models and prepares the data used for the GARCH-X analysis.
+  - `05_GARCH_X.r` — the GARCH-X analysis.
+  - `Paper.pdf` — the term paper describing the full method and results.
 
 ## Reproducability
 
