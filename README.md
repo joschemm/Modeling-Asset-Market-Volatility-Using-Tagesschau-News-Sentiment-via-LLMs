@@ -29,7 +29,9 @@ The main part of this project was made with python, but the GARCH-X model was ca
 
 ## The project currently contains:
 
-- `Data` —  a folder containing the raw and processed data. Does **NOT** contain the scraped articles, as I do no want to violate any guidelines.
+- `Data` —  a folder containing the processed data. Does **NOT** contain the scraped articles, as I do no want to violate any guidelines. It does include:
+  - `tagesschau_sentiment.csv` altered from its original, contains only the article_ID and its given sentiment from the LLM
+  - `dax_with_sentiment.csv` original, contains dax prices sentiment score of the trading day and article count of the trading day  
 - `Figures and Tables` — the most important figures and tables from the results
 - `scripts` — the actual code. Contains the following documents:
   - `01_The_webscraper.py` — collects article data from the Tagesschau archive.
@@ -37,12 +39,12 @@ The main part of this project was made with python, but the GARCH-X model was ca
   - `03_sentiment_score_evaluation.ipynb` — evaluates sentiment classification against Financial PhraseBank labels.
   - `04_GARCH_ARDL.ipynb` — estimates GARCH and ARDL models and prepares the data used for the GARCH-X analysis.
   - `05_GARCH_X.r` — the GARCH-X analysis.
-  - `Paper.pdf` — the term paper describing the full method and results.
+- `Paper.pdf` — the term paper describing the full method and results.
 
 ## Reproducability
 
-To reproduce the project, the reader needs to include its own API-key, to update the file paths and to extend the end time of the webscraper, which is currently only scraping 2020. The article dataset is due to policy reasons not included. So the reproducibility of this project is to some degree restricted. I am sorry. 
+To reproduce the project, the reader needs to include its own API-key, to update the file paths and to extend the end time of the webscraper, which is currently only scraping 2020. The article datasets are due to possible policy reasons not included. So the reproducibility of this project is to some degree restricted. I am sorry. 
 
 The analysis uses Python packages including pandas, NumPy, matplotlib, seaborn, yfinance, openpyxl, BeautifulSoup, requests, `arch`, statsmodels, SciPy, and Stargazer. The sentiment-scoring notebook additionally uses the OpenAI Python client. 
 
-See `Paper.pdf` for the detailed methodology, results, discussion, and references.
+See `Paper.pdf` for the detailed methodology, results, discussion, and references. Note, that I modified pages to cover my full name and sign. 
